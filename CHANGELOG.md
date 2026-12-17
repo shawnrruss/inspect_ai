@@ -1,5 +1,29 @@
 # Changelog
 
+## [0.3.299](https://github.com/UKGovernmentBEIS/inspect_ai/compare/0.3.298...0.3.299) (2026-12-17)
+
+
+### Features
+
+* **mistral:** model info for Mistral 5 Flash and Mistral 5 Nano ([#7457](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7457)) ([25fa1a6](https://github.com/UKGovernmentBEIS/inspect_ai/commit/25fa1a6c49c145c4da22f568bf0f2935da1feee9))
+* **sentinel:** word the sidecar's terminated and completed causes ([#7416](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7416)) ([1432ec9](https://github.com/UKGovernmentBEIS/inspect_ai/commit/1432ec93ad9a7c1d9aef398c7feb813895e52489))
+
+
+### Bug Fixes
+
+* **bridge:** bridged Gemini agents' seed is forwarded instead of dropped ([#6658](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6658)) ([c3f5102](https://github.com/UKGovernmentBEIS/inspect_ai/commit/c3f5102c48823ac823e6949c608d5efbe2c788ff))
+* hash log attachments with SHA-256 ([#7380](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7380)) ([094490f](https://github.com/UKGovernmentBEIS/inspect_ai/commit/094490f0769b07311a9ebcec9974e7d4e78e1101))
+* **hf:** report max_tokens and stop instead of unknown stop_reason ([#7436](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7436)) ([c91f884](https://github.com/UKGovernmentBEIS/inspect_ai/commit/c91f884ea9b9666fef879b1855225d846e847563))
+* **openrouter:** retry a rate limit or server error returned inside a 200 response ([#6713](https://github.com/UKGovernmentBEIS/inspect_ai/issues/6713)) ([7bd2725](https://github.com/UKGovernmentBEIS/inspect_ai/commit/7bd2725868073469cc81c84f90b8e744d22452c1))
+* preserve recorded event order when rescoring logs ([#7353](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7353)) ([55ca613](https://github.com/UKGovernmentBEIS/inspect_ai/commit/55ca613c1310a96d6e06e7c6769dee7ea7106f31))
+* **sentinel:** a retry is never scored on an earlier attempt's sidecar monitor state ([#7292](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7292)) ([7166bf7](https://github.com/UKGovernmentBEIS/inspect_ai/commit/7166bf7b89f49172e0a3842f2711c9d5e8ec2051))
+* tamper-evident HTTP store accepts a host with '_', such as a Docker Compose service name ([#7394](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7394)) ([56c7beb](https://github.com/UKGovernmentBEIS/inspect_ai/commit/56c7beb218901d04417b1850e992fc986c79deb6))
+
+
+### Performance Improvements
+
+* **view:** load in-progress samples from S3 faster ([#7406](https://github.com/UKGovernmentBEIS/inspect_ai/issues/7406)) ([33559cb](https://github.com/UKGovernmentBEIS/inspect_ai/commit/33559cbc71f2768a418a253a83f43495366dcbcb))
+
 ## [0.3.298](https://github.com/UKGovernmentBEIS/inspect_ai/compare/0.3.297...0.3.298) (2026-12-16)
 
 
